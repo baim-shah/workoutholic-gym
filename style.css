@@ -95,6 +95,41 @@ body{
     box-shadow: 0 0 0 3px rgba(255,255,255,0.12);
 }
 
+.site-main{
+    width: 100%;
+}
+
+.hero{
+    min-height: calc(100vh - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+
+
+.hero-content{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.hero-word{
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin: 0;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    transition: transform 200ms ease, color 200ms ease;
+}
+
+.hero-word:hover{
+    transform: scale(1.1);
+    color: var(--text);
+}
+
 @media (prefers-color-scheme: dark){
     :root {
         --bg: #0b0f12;
