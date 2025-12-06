@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Workoutholic Gym</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="main-page-header">
+            <div class="header-contain">
+                <section class="left-section">
+                    <a href="#">
+                        <img class="icon" src="Images/Workoutholic_Gym_Icon.jpg" alt="Gym Icon">
+                    </a>
+                </section>
+
+                <section class="middle-section">
+                    <nav class="nav-links">
+                        <a href="#" class="home-header">Home</a>
+                        <a href="#" class="aboutus-header">About Us</a>
+                        <a href="#" class="location-header">Location</a>
+                        <a href="#" class="gallery-header">Gallery</a>
+                        <a href="#" class="contact-header">Contact</a>
+                    </nav>
+            </div>
+            
+        </header>
+
+        <main class="site-main">
+            <section class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-word">LIFT</h1>
+                    <h1 class="hero-word">REST</h1>
+                    <h1 class="hero-word">GROW</h1>
+                    
+                </div>
+            </section>
+        </main>
+
+        <script>
+            (function(){
+                const header = document.querySelector('.main-page-header');
+                let lastScroll = 0;
+                let ticking = false;
+
+                function onScroll() {
+                    const current = window.pageYOffset || document.documentElement.scrollTop;
+                    if (current <= 0) {
+                        header.classList.remove('hidden');
+                    } else if (current > lastScroll && current > 80) {
+                        header.classList.add('hidden');
+                    } else if (current < lastScroll) {
+                        header.classList.remove('hidden');
+                    }
+
+                    lastScroll = current;
+                    ticking = false;
+                }
+                window.addEventListener('scroll', function() {
+                    if (!ticking) {
+                        window.requestAnimationFrame(onSScroll);
+                        ticking = true;
+                    }
+                }, { passive: true});
+            })();
+        </script>
+    </body>
+</html>
