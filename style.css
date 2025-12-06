@@ -125,9 +125,60 @@ body{
     transition: transform 200ms ease, color 200ms ease;
 }
 
+.hero-description{
+  color: var(--text);
+  letter-spacing: 4px;
+  margin-top:  0;
+}
+
 .hero-word:hover{
-    transform: scale(1.1);
+    transform: scale(1.05);
     color: var(--text);
+}
+
+.btn{
+  margin: 0 auto;
+  width: 150px;
+  padding 12px  25px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.section{
+  padding: 60px 15%;
+  text-align: center;
+}
+.gray{
+  background: var(--muted);
+}
+.facilities {
+  list-style: none;
+  padding: 0;
+}
+.facilities li{
+  margin: 10px 0;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+.plan{
+  background: var(--bg)
+  padding 20px 30px;
+  border-radius: 8px;
+  width: 200px;
+}
+
+footer {
+  background: var (--suface);
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
 }
 
 @media (prefers-color-scheme: dark){
